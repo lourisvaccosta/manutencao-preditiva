@@ -2,7 +2,7 @@
 
 Modelo Random Forest que prevê falhas de máquinas a partir de temperatura, torque, rotação e desgaste de ferramenta, usando o dataset público **AI4I 2020 Predictive Maintenance**.
 
-**Demo ao vivo:** https://SEU-USUARIO.github.io/manutencao-preditiva/ (o modelo roda inteiro no navegador)
+**Demo ao vivo:** https://lourisvaccosta.github.io/manutencao-preditiva/ (o modelo roda inteiro no navegador)
 
 ## Resultados (2.000 amostras de teste, limiar 0,306)
 
